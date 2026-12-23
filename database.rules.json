@@ -6,6 +6,10 @@
       "$spot": {
         ".validate": "newData.isNumber() && (newData.val() == 0 || newData.val() == 1 || newData.val() == 2)"
       }
+    },
+    "radio": {
+      ".read": "auth != null",
+      ".write": "auth != null"
     }
   }
 }
